@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item android:id="@+id/calcul_standard"
+            android:title="Standard" />
+
+        <item android:id="@+id/calcul_scientific"
+            android:title="Scientifique" />
+
+        <item android:id="@+id/calcul_graph"
+            android:title="Graphique" />
+
+    </group>
+
+    <item android:title="Paramètres">
+        <menu>
+            <item android:id="@+id/nav_settings" android:title="Settings" />
+            <item android:id="@+id/nav_logout" android:title="Se déconnecter" />
+        </menu>
+    </item>
+
+</menu>

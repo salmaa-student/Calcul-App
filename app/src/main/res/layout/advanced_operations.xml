@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fonctions Avancées"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:textColor="#1E293B"/>
+
+     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnCbrt" android:text="∛" android:textSize="20sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnAbs" android:text="|x|" android:textSize="18sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnSinInv" android:text="sin⁻¹" android:textSize="16sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+    </LinearLayout>
+
+     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnCosInv" android:text="cos⁻¹" android:textSize="16sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnTanInv" android:text="tan⁻¹" android:textSize="16sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnLog2" android:text="log₂" android:textSize="16sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+    </LinearLayout>
+
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="16dp">
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnSinh" android:text="sinh" android:textSize="16sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnCosh" android:text="cosh" android:textSize="16sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnTanh" android:text="tanh" android:textSize="16sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnExp" android:text="e^x" android:textSize="16sp" android:textColor="#1E293B" android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" app:cornerRadius="10dp" android:layout_margin="2dp" android:backgroundTint="#E2E8F0"/>
+    </LinearLayout>
+
+     <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnDialogClose"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CANCEL"
+        android:backgroundTint="#EF4444"
+        android:textColor="#FFFFFF"/>
+</LinearLayout>
